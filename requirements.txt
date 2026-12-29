@@ -1,0 +1,17 @@
+# Smart Crop Mapping And Monitoring Using Machine Learning
+# Install with: python -m pip install -r requirements.txt
+# Python 3.12 recommended
+
+torch==2.14.0
+torchvision==0.29.0
+opencv-python==5.0.0.93
+scikit-learn==1.9.1
+matplotlib==3.11.2
+pillow==12.3.0
+pandas==3.0.6
+streamlit==1.64.0
+rasterio==1.5.1
+folium==0.20.0
+jupyter==1.1.1
+kagglehub==1.0.2
+pyserial==3.5

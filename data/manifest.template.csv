@@ -1,0 +1,6 @@
+sequence_id,image_path,observed_at,label,latitude,longitude,split
+field01_tile001,data/images/field01_tile001_2026-06-01.jpg,2026-06-01,healthy,11.0168,76.9558,train
+field01_tile001,data/images/field01_tile001_2026-06-15.jpg,2026-06-15,healthy,11.0168,76.9558,train
+field01_tile002,data/images/field01_tile002_2026-06-01.jpg,2026-06-01,stressed,11.0172,76.9564,train
+field01_tile002,data/images/field01_tile002_2026-06-15.jpg,2026-06-15,stressed,11.0172,76.9564,train
+field02_tile001,data/images/field02_tile001_2026-06-01.jpg,2026-06-01,healthy,11.0180,76.9571,val
